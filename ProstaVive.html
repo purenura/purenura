@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProstaVive™ | Natural Prostate Health & Vitality Formula</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="./favicon.png">
+  <link rel="dns-prefetch" href="https://hop.clickbank.net">
+  <link rel="preconnect" href="https://hop.clickbank.net" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4L52GV8CYB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4L52GV8CYB');
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue-dark: #0c2d48;
+      --blue-mid: #145da0;
+      --blue-light: #2e8bc0;
+      --gold: #f59e0b;
+      --bg: #f4f8fb;
+      --text: #1e293b;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; color: var(--text); background: #fff; line-height: 1.65; }
+    @keyframes floatTub { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+
+    .bar { background: var(--blue-dark); color: #fff; text-align: center; padding: 10px 15px; font-size: 0.85rem; font-weight: 600; }
+    .bar span { color: var(--gold); }
+    .container { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+    header { padding: 16px 0; border-bottom: 1px solid #e2e8f0; background: #fff; }
+    .header-row { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.6rem; font-weight: 800; color: var(--blue-dark); text-decoration: none; }
+    .logo span { color: var(--blue-light); }
+    .top-btn { background: var(--blue-mid); color: #fff; padding: 9px 18px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.85rem; }
+
+    .hero { padding: 54px 0; background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 70%); }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; animation: fadeIn 0.7s ease; }
+    .pill-tag { display: inline-block; background: #dbeafe; color: var(--blue-dark); font-size: 0.78rem; font-weight: 800; padding: 5px 12px; border-radius: 99px; text-transform: uppercase; margin-bottom: 14px; }
+    h1 { font-size: 2.4rem; line-height: 1.2; color: var(--blue-dark); font-weight: 800; margin-bottom: 16px; }
+    .hero p { color: var(--muted); font-size: 1.05rem; margin-bottom: 22px; }
+    .checks { list-style: none; margin-bottom: 28px; }
+    .checks li { margin-bottom: 10px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+    .checks li::before { content: "✓"; background: var(--blue-mid); color: #fff; width: 20px; height: 20px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.75rem; }
+
+    .cta { display: inline-block; background: linear-gradient(135deg, #f59e0b, #d97706); color: #0c2d48; font-weight: 800; font-size: 1.08rem; padding: 16px 32px; border-radius: 8px; text-decoration: none; box-shadow: 0 8px 20px rgba(245, 158, 11, 0.35); transition: 0.2s; }
+    .cta:hover { transform: translateY(-2px); }
+    .sub-note { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 8px; }
+
+    .showcase { background: #fff; border: 1px solid #dbeafe; border-radius: 18px; padding: 30px; text-align: center; box-shadow: 0 16px 36px rgba(12, 45, 72, 0.08); }
+    .showcase img, .showcase svg { max-width: 260px; animation: floatTub 3.8s ease-in-out infinite; }
+    .tags { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+    .tags span { background: #f0f9ff; color: var(--blue-dark); font-size: 0.76rem; font-weight: 700; padding: 5px 10px; border-radius: 6px; }
+
+    .section { padding: 56px 0; }
+    .sec-alt { background: var(--bg); border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; }
+    .sec-title { text-align: center; max-width: 700px; margin: 0 auto 38px; }
+    .sec-title h2 { font-size: 1.95rem; color: var(--blue-dark); font-weight: 800; margin-bottom: 10px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px; transition: 0.25s; }
+    .card:hover { border-color: var(--blue-light); transform: translateY(-3px); }
+    .card h3 { color: var(--blue-dark); font-size: 1.1rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.92rem; }
+
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+    .box { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 28px; }
+    .box-blue { background: var(--blue-dark); color: #fff; border-radius: 14px; padding: 28px; }
+    .box-blue h3 { color: var(--gold); margin-bottom: 12px; }
+    .box h3 { color: var(--blue-dark); margin-bottom: 12px; }
+
+    .footer-cta { background: linear-gradient(135deg, var(--blue-dark), var(--blue-mid)); color: #fff; text-align: center; padding: 58px 20px; }
+    .footer-cta h2 { font-size: 2rem; font-weight: 800; margin-bottom: 12px; }
+    .footer-cta p { max-width: 600px; margin: 0 auto 26px; color: #dbeafe; }
+
+    footer { background: #071929; color: #94a3b8; padding: 34px 20px; text-align: center; font-size: 0.8rem; }
+    .footer-wrap { max-width: 860px; margin: 0 auto; }
+    .policy-link { display: inline-block; color: var(--gold); font-weight: 700; margin: 12px 0; text-decoration: underline; }
+    @media (max-width: 820px) { .hero-grid, .grid-3, .split { grid-template-columns: 1fr; } h1 { font-size: 1.9rem; } }
+  </style>
+</head>
+<body>
+  <div class="bar">Men's Prostate & Vitality Powder • <span>180-Day Money-Back Guarantee</span></div>
+  <header>
+    <div class="container header-row">
+      <a href="https://ea8fdjvilezmdufauj0dzc4n3i.hop.clickbank.net" target="_blank" rel="nofollow noopener" class="logo">Prosta<span>Vive</span></a>
+      <a href="https://ea8fdjvilezmdufauj0dzc4n3i.hop.clickbank.net" target="_blank" rel="nofollow noopener" class="top-btn">Official Store →</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill-tag">Natural Men's Health & Blood Flow Support</span>
+        <h1>Support Healthy Prostate Function, Strong Urine Flow & Deep Sleep</h1>
+        <p>ProstaVive is a fast-absorbing daily powder formula packed with targeted minerals, herbs, and antioxidants designed to promote healthy prostate blood circulation and urinary comfort.</p>
+        <ul class="checks">
+          <li>Supports healthy prostate size and smooth urinary flow</li>
+          <li>Promotes uninterrupted nighttime sleep & daytime energy</li>
+          <li>Easy-to-mix daily scoop — dissolves smoothly in water</li>
+          <li>100% natural, non-GMO & crafted in an FDA-registered facility</li>
+        </ul>
+        <a href="https://ea8fdjvilezmdufauj0dzc4n3i.hop.clickbank.net" target="_blank" rel="nofollow noopener" class="cta">Visit Official ProstaVive Website →</a>
+        <span class="sub-note">Protected by a Full 180-Day Satisfaction Guarantee</span>
+      </div>
+      <div class="showcase">
+        <img src="pht1.png" alt="ProstaVive Prostate Support Powder"
+          <div class="tags">
+          <span>💧 Fast-Dissolving Powder</span>
+          <span>🌿 Mineral & Herb Blend</span>
+          <span>🛡️ 180-Day Guarantee</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sec-alt">
+    <div class="container">
+      <div class="sec-title">
+        <h2>Key Nutrients Inside ProstaVive</h2>
+        <p>Formulated to nourish prostate tissue, support healthy nitric oxide circulation, and promote balanced male hormone vitality.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><h3>Boron</h3><p>An essential trace mineral studied for supporting healthy cellular inflammation balance and prostate comfort.</p></div>
+        <div class="card"><h3>Tongkat Ali</h3><p>Traditional botanical extract known to support male vitality, stamina, and healthy hormone balance.</p></div>
+        <div class="card"><h3>Ashwagandha</h3><p>Adaptogenic root that helps reduce everyday stress, support restful sleep, and boost physical endurance.</p></div>
+        <div class="card"><h3>Fenugreek & Panax Ginseng</h3><p>Work together to promote healthy blood circulation, nitric oxide activity, and daytime energy.</p></div>
+        <div class="card"><h3>Maca Root & Nettle Root</h3><p>Supports urinary tract comfort, bladder emptying, and overall male reproductive wellness.</p></div>
+        <div class="card"><h3>Zinc, Magnesium & Vitamin D</h3><p>Foundational micronutrients vital for prostate cellular health, immunity, and deep restorative sleep.</p></div>
+      </div>
+      <div style="text-align:center; margin-top:34px;">
+        <a href="https://ea8fdjvilezmdufauj0dzc4n3i.hop.clickbank.net" target="_blank" rel="nofollow noopener" class="cta">Check Official Multi-Bottle Discounts →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split">
+      <div class="box">
+        <h3>Simple Daily Routine</h3>
+        <p style="color:var(--muted);">Mix <strong>1 scoop of ProstaVive</strong> into a glass of water or your favorite beverage each day. Because it is delivered as a fine powder rather than compressed pills, the minerals and botanicals absorb quickly into your system.</p>
+      </div>
+      <div class="box-blue">
+        <h3>180-Day 100% Money-Back Guarantee</h3>
+        <p style="color:#dbeafe;">Order with complete confidence from the official ProstaVive store. You have a full 180 days to experience improved urinary comfort and vitality—or request a prompt, hassle-free refund.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="footer-cta">
+    <div class="container">
+      <h2>Order Authentic ProstaVive Directly Today</h2>
+      <p>Visit the official website to view current bundle pricing, free shipping options, and bonus wellness guides.</p>
+      <a href="https://ea8fdjvilezmdufauj0dzc4n3i.hop.clickbank.net" target="_blank" rel="nofollow noopener" class="cta">Go to Official Website Now →</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-wrap">
+      <p><strong>Affiliate &amp; Health Disclosure:</strong> This website is an independent informational guide and contains affiliate links. We may earn a commission if you make a purchase through these links at no extra cost to you. Statements have not been evaluated by the FDA. ProstaVive is not intended to diagnose, treat, cure, or prevent any disease.</p>
+      <a href="https://purenura.github.io/purenura/legal.html?utm_source=pinterest" target="_blank" rel="noopener" class="policy-link">Privacy Policy, Terms of Use &amp; Legal Disclosures</a>
+      <p>&copy; 2026 PureNura Wellness Guide. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

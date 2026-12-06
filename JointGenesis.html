@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joint Genesis™ by BioDynamix | Joint Comfort & Mobility Overview</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="./favicon.png">
+  <link rel="dns-prefetch" href="https://hop.clickbank.net">
+  <link rel="preconnect" href="https://hop.clickbank.net" crossorigin>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4L52GV8CYB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4L52GV8CYB');
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #14284b;
+      --yellow: #facc15;
+      --yellow-dark: #eab308;
+      --teal: #0d9488;
+      --bg: #f8fafc;
+      --text: #1e293b;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; color: var(--text); background: #ffffff; line-height: 1.65; }
+    @keyframes floatY { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    @keyframes slideIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+
+    .top-strip { background: var(--navy); color: #fff; text-align: center; padding: 10px 15px; font-size: 0.85rem; font-weight: 600; }
+    .top-strip span { color: var(--yellow); }
+    .container { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+    header { border-bottom: 1px solid #e2e8f0; padding: 16px 0; background: #fff; }
+    .header-flex { display: flex; justify-content: space-between; align-items: center; }
+    .brand { font-size: 1.5rem; font-weight: 800; color: var(--navy); text-decoration: none; }
+    .brand span { color: var(--teal); }
+    .header-cta { background: var(--yellow); color: var(--navy); padding: 9px 18px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.85rem; }
+
+    .hero { padding: 54px 0; background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%); }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; animation: slideIn 0.7s ease; }
+    .tag { display: inline-block; background: #ccfbf1; color: #115e59; font-weight: 800; font-size: 0.78rem; padding: 5px 12px; border-radius: 6px; text-transform: uppercase; margin-bottom: 14px; }
+    h1 { font-size: 2.4rem; line-height: 1.2; color: var(--navy); font-weight: 800; margin-bottom: 16px; }
+    .hero p { color: var(--muted); font-size: 1.05rem; margin-bottom: 22px; }
+    .list { list-style: none; margin-bottom: 28px; }
+    .list li { margin-bottom: 10px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+    .list li::before { content: "✔"; color: var(--teal); font-weight: 800; }
+
+    .btn-primary { display: inline-block; background: var(--yellow); color: var(--navy); font-weight: 800; font-size: 1.08rem; padding: 16px 32px; border-radius: 8px; text-decoration: none; box-shadow: 0 8px 20px rgba(234, 179, 8, 0.35); transition: 0.2s; }
+    .btn-primary:hover { background: var(--yellow-dark); transform: translateY(-2px); }
+    .note { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 8px; }
+
+    .bottle-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 30px; text-align: center; box-shadow: 0 16px 36px rgba(20, 40, 75, 0.08); }
+    .bottle-card img, .bottle-card svg { max-width: 250px; animation: floatY 3.8s ease-in-out infinite; }
+    .badges { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+    .badges span { background: #f1f5f9; color: var(--navy); font-size: 0.76rem; font-weight: 700; padding: 5px 10px; border-radius: 6px; }
+
+    .section { padding: 56px 0; }
+    .bg-soft { background: var(--bg); border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; }
+    .sec-head { text-align: center; max-width: 700px; margin: 0 auto 38px; }
+    .sec-head h2 { font-size: 1.95rem; color: var(--navy); font-weight: 800; margin-bottom: 10px; }
+    .ing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .ing-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px; transition: 0.25s; }
+    .ing-card:hover { border-color: var(--teal); transform: translateY(-3px); }
+    .ing-card h3 { color: var(--navy); font-size: 1.1rem; margin-bottom: 8px; }
+    .ing-card p { color: var(--muted); font-size: 0.92rem; }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+    .box { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 28px; }
+    .box-navy { background: var(--navy); color: #fff; border-radius: 14px; padding: 28px; }
+    .box-navy h3 { color: var(--yellow); margin-bottom: 12px; }
+    .box h3 { color: var(--navy); margin-bottom: 12px; }
+
+    .cta-banner { background: var(--navy); color: #fff; text-align: center; padding: 58px 20px; }
+    .cta-banner h2 { font-size: 2rem; font-weight: 800; margin-bottom: 12px; }
+    .cta-banner p { max-width: 620px; margin: 0 auto 26px; color: #cbd5e1; }
+
+    footer { background: #0b162c; color: #94a3b8; padding: 34px 20px; text-align: center; font-size: 0.8rem; }
+    .footer-wrap { max-width: 860px; margin: 0 auto; }
+    .policy-link { display: inline-block; color: var(--yellow); font-weight: 700; margin: 12px 0; text-decoration: underline; }
+    @media (max-width: 820px) { .hero-grid, .ing-grid, .two-col { grid-template-columns: 1fr; } h1 { font-size: 1.9rem; } }
+  </style>
+</head>
+<body>
+  <div class="top-strip">BioDynamix Doctor-Formulated • <span>180-Day Empty-Bottle Guarantee</span></div>
+  <header>
+    <div class="container header-flex">
+      <a href="https://20d83g5jsc3mbued3d2gs6vkeg.hop.clickbank.net" target="_blank" rel="nofollow noopener" class="brand">JOINT <span>GENESIS™</span></a>
+      <a href="https://20d83g5jsc3mbued3d2gs6vkeg.hop.clickbank.net" target="_blank" rel="nofollow noopener" class="header-cta">Check Availability →</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">Synovial Fluid & Cartilage Support</span>
+        <h1>Nourish Your Joints, Lubricate Cartilage & Move With Comfort</h1>
+        <p>Joint Genesis by BioDynamix is formulated to replenish hyaluronan levels in synovial fluid—helping cushion, lubricate, and support flexible, comfortable joints as you age.</p>
+        <ul class="list">
+          <li>Features patented Mobilee® to support synovial fluid thickness</li>
+          <li>Combines French Maritime Pine Bark, Ginger & Boswellia</li>
+          <li>Enhanced with BioPerine® for optimal nutrient absorption</li>
+          <li>Just 1 easy-to-swallow capsule every morning</li>
+        </ul>
+        <a href="https://20d83g5jsc3mbued3d2gs6vkeg.hop.clickbank.net" target="_blank" rel="nofollow noopener" class="btn-primary">Visit Official Joint Genesis Website →</a>
+        <span class="note">Backed by a 180-Day 100% Money-Back Guarantee</span>
+      </div>
+      <div class="bottle-card">
+        <img src="https://jointgenesis.com/assets/images/product-bottle.png" alt="Joint Genesis Supplement Bottle" onerror="this.outerHTML='<svg viewBox=\'0 0 240 280\' xmlns=\'http://www.w3.org/2000/svg\'><rect x=\'62\' y=\'70\' width=\'116\' height=\'185\' rx=\'20\' fill=\'#ffffff\' stroke=\'#cbd5e1\' stroke-width=\'3\'/><rect x=\'76\' y=\'38\' width=\'88\' height=\'34\' rx=\'8\' fill=\'#e2e8f0\'/><path d=\'M145 115 A45 45 0 1 1 115 195\' fill=\'none\' stroke=\'#facc15\' stroke-width=\'14\' stroke-linecap=\'round\'/><text x=\'120\' y=\'100\' fill=\'#14284b\' font-family=\'sans-serif\' font-weight=\'800\' font-size=\'12\' text-anchor=\'middle\'>BIODYNAMIX</text><text x=\'120\' y=\'158\' fill=\'#14284b\' font-family=\'sans-serif\' font-weight=\'800\' font-size=\'16\' text-anchor=\'middle\'>Joint Genesis</text><text x=\'120\' y=\'178\' fill=\'#0d9488\' font-family=\'sans-serif\' font-weight=\'700\' font-size=\'10\' text-anchor=\'middle\'>MOBILITY &amp; FLEXIBILITY</text></svg>'" />
+        <div class="badges">
+          <span>🧬 Mobilee® Formula</span>
+          <span>🌿 Vegan & Non-GMO</span>
+          <span>🇺🇸 USA cGMP Facility</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-soft">
+    <div class="container">
+      <div class="sec-head">
+        <h2>5 Clinically Researched Ingredients in Joint Genesis</h2>
+        <p>Designed to address age-related loss of hyaluronan and support a healthy inflammatory response in the joints.</p>
+      </div>
+      <div class="ing-grid">
+        <div class="ing-card"><h3>Mobilee® (80 mg)</h3><p>A patented rooster-comb matrix rich in hyaluronic acid, collagen, and polysaccharides that helps multiply natural hyaluronan production in synovial fluid.</p></div>
+        <div class="ing-card"><h3>French Maritime Pine Bark</h3><p>Potent antioxidant extract that works synergistically with Mobilee® to promote joint comfort and physical function.</p></div>
+        <div class="ing-card"><h3>Ginger Root</h3><p>Supports a healthy inflammatory response in joint tissues and helps ease everyday stiffness.</p></div>
+        <div class="ing-card"><h3>Boswellia Serrata</h3><p>Rich in boswellic acids to help soothe joint discomfort and support long-term cartilage resilience.</p></div>
+        <div class="ing-card"><h3>BioPerine® (Black Pepper)</h3><p>Clinically studied black pepper extract included to maximize the bioavailability and absorption of every ingredient.</p></div>
+        <div class="ing-card"><h3>Clean Allergen-Free Formula</h3><p>Free from gluten, dairy, soy, nuts, crustaceans, and GMOs—manufactured in an FDA-inspected facility.</p></div>
+      </div>
+      <div style="text-align:center; margin-top:34px;">
+        <a href="https://20d83g5jsc3mbued3d2gs6vkeg.hop.clickbank.net" target="_blank" rel="nofollow noopener" class="btn-primary">View Official Bundles & Pricing →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+      <div class="box">
+        <h3>Why Synovial Fluid Matters</h3>
+        <p style="color:var(--muted);">Your cartilage has no direct blood supply—it relies on thick, nutrient-rich synovial fluid ("joint jelly") for lubrication, shock absorption, and oxygen delivery. Joint Genesis helps restore the hyaluronan molecules that keep this fluid thick and protective.</p>
+      </div>
+      <div class="box-navy">
+        <h3>180-Day "Empty Bottle" Guarantee</h3>
+        <p style="color:#e2e8f0;">Every order placed on the official BioDynamix website comes with an industry-leading 180-day refund policy. Try Joint Genesis for up to 6 months, and if you aren't thrilled with your mobility and comfort, return the bottles for a full refund.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Experience Smoother, More Flexible Movement</h2>
+      <p>Order directly from the official Joint Genesis website to ensure genuine BioDynamix quality and full 180-day guarantee coverage.</p>
+      <a href="https://20d83g5jsc3mbued3d2gs6vkeg.hop.clickbank.net" target="_blank" rel="nofollow noopener" class="btn-primary">Go to Official Website Now →</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-wrap">
+      <p><strong>Affiliate &amp; Health Disclosure:</strong> This page is an independent informational overview and contains affiliate links. We may receive a commission if you purchase through links on this site at no extra cost to you. Statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+      <a href="https://purenura.github.io/purenura/legal.html?utm_source=pinterest" target="_blank" rel="noopener" class="policy-link">Privacy Policy, Terms of Service &amp; Legal Disclosures</a>
+      <p>&copy; 2026 PureNura Wellness Guide. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
